@@ -1,0 +1,23 @@
+NovaFolio/
+│
+├── index.html
+│
+├── css/
+│   ├── style.css
+│   ├── responsive.css
+│   └── animations.css
+│
+├── js/
+│   ├── main.js
+│   ├── theme.js
+│   └── typing.js
+│
+├── images/
+│   ├── avatar.png
+│   ├── hero-bg.png
+│   ├── project1.jpg
+│   ├── project2.jpg
+│   └── project3.jpg
+│
+├── resume.pdf
+└── README.md
